@@ -12,6 +12,7 @@ I am a senior lecturer in the Department of Banking and Finance at Monash Busine
 |---|---|
 | `index.html` | The website: one page with its styles and script included |
 | `Wayne-Wan-CV.pdf` | Curriculum vitae |
+| `pdf.min.mjs`, `pdf.worker.min.mjs` | [PDF.js](https://mozilla.github.io/pdf.js/) by Mozilla (Apache License 2.0), which shows the CV on phones |
 | `photo.jpg`, `icon.svg` | Portrait and browser icon |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 
